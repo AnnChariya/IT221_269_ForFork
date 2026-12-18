@@ -17,9 +17,12 @@
 				<li><a href="room.php">ห้องพัก&ราคา</li>
 				<li><a herf="guest.php">สมุดเยี่ยม</li>
 				<li><a href="contact.php">ติดต่อ</li>
+				<li><a href="extra.php">อื่นๆ</li>
 				</ul><p>
 				<?php include "login_form.php";?>
 			</td>
         </tr>
     </table>
 </body>
+
+//hello, i hope this finds the reader
